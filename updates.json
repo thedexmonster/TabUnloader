@@ -1,1 +1,18 @@
-{"addons":{"tab-unloader@local.firefox":{"updates":[]}}}
+{
+  "addons": {
+    "tab-unloader@local.firefox": {
+      "updates": [
+        {
+          "version": "0.1.8",
+          "update_link": "https://thedexmonster.github.io/TabUnloader/releases/Tab-Unloader-0.1.8-signed.xpi",
+          "update_hash": "sha256:5492543decf0d81cf99561c31fc205b8c207968dc03e9458e68e06607ecb5cbc",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
